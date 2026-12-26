@@ -96,7 +96,7 @@ export const MOMENT_FEATURE = {
   src: p2,
 };
 export const MOMENTS = [
-  { g: "Scouting", items: [{ l: "Scout camp", src: s2 }, { l: "International jamboree" , src: s1}, { l: "Community service camp", src: s3 }] },
+  { g: "Scouting", items: [{ l: "School President’s Scouts", src: s2 }, { l: "President’s Scout Award Ceremony" , src: s1}, { l: "Troop Leader", src: s3 }] },
   { g: "Rotaract & Leo", items: [{ l: "Hi 5", src: L1 }, { l: "Shore Shine", src: L4 }, { l: "Leo Olympics", src: L3 }] },
   { g: "Community Engagement", items: [{ l: "Academic Teaching", src: T1}, { l: "Old Scout Association", src: T2 }, { l: "Sasnaka Sansada Foundation", src: T3 }] },
 ];
