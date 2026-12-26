@@ -16,10 +16,6 @@ import T1 from "./Assets/T1.jpeg";
 import T2 from "./Assets/T2.jpg";
 import T3 from "./Assets/T3.jpeg";
 
-// Moments photos: import them here, e.g.
-// import grad from "./Assets/graduation.jpg";
-// then set  src: grad  on the matching item below. Items without src show an "Add photo" placeholder.
-
 
 export const NAV = [["about","About"],["research","Publications"],["projects","Research"],["academic","Academic"],["professional","Professional"],["community","Non-academic"],["skills","Skills"], ["moments","Moments"]];
 
@@ -74,7 +70,7 @@ export const EDU = [
 ];
 
 export const ACADEMIC_PROJECTS = [
-  ["Lung Disease Prediction System", "", "Developed a CNN-based deep learning prototype to classify chest X-rays into COVID-19, tuberculosis, pneumonia, and normal categories, using image preprocessing, data augmentation, and class weighting to achieve over 90% accuracy.", ["Deep Learning","CNN" , "Good Health and Well-being"], [["GitHub Repository", "https://github.com/VikasithaSathsara/Lung-Disease-Prediction-System.git", "github"], ["Demo", "https://youtu.be/0LybQvS2bU8", "demo"]]],
+  ["Lung Disease Prediction System", "", "Developed a CNN-based deep learning prototype to classify chest X-rays into COVID-19, tuberculosis, pneumonia, and normal categories, using image preprocessing, data augmentation, and class weighting to achieve over 90% accuracy.", ["Deep Learning","CNN" , "Good Health and Well-being"], [["GitHub Repository", "https://github.com/VikasithaSathsara/Lung-Disease-Prediction-System.git", "github"], ["Watch Demo", "https://youtu.be/0LybQvS2bU8", "demo"]]],
   ["Game Map Pathfinding System", "", "Implemented the A* search algorithm in Java to find optimal paths through obstacle-filled grid maps. Evaluated algorithmic complexity using Big-O notation, exploring efficient pathfinding techniques relevant to intelligent navigation and smart mobility.", ["Algorithms & Optimization", "Java", "Smart Mobility Systems"], [["GitHub Repository", "https://github.com/VikasithaSathsara/Game-Map-Pathfinding-System.git", "github"]]],
   ["Consultation Management System", "", "Developed an object-oriented Java application with a graphical interface to manage doctors, patient registrations, consultation bookings and costs, streamlining healthcare administration.", ["GUI Development" , "Object-Oriented Programming", "Good Health and Well-being"], [["GitHub Repository", "https://github.com/VikasithaSathsara/Consultation-Management-System.git", "github"]]],
   // ["Academic Progression Prediction System", "", "Developed a Python-based application to predict student academic progression outcomes, incorporating input validation, file handling, data structures, and histogram visualisation to support academic performance analysis.", [ "Data Visualisation" ,"Python", "Quality Education"], [["GitHub Repository", "#"]]],
@@ -96,7 +92,7 @@ export const MOMENT_FEATURE = {
   src: p2,
 };
 export const MOMENTS = [
-  { g: "Scouting", items: [{ l: "School President’s Scouts", src: s2 }, { l: "President’s Scout Award Ceremony" , src: s1}, { l: "Troop Leader", src: s3 }] },
+  { g: "Scouting", items: [{ l: "President’s Scout Awardees", src: s2 }, { l: "President’s Scout Award Ceremony" , src: s1}, { l: "Troop Leader", src: s3 }] },
   { g: "Rotaract & Leo", items: [{ l: "Hi 5", src: L1 }, { l: "Shore Shine", src: L4 }, { l: "Leo Olympics", src: L3 }] },
   { g: "Community Engagement", items: [{ l: "Academic Teaching", src: T1}, { l: "Old Scout Association", src: T2 }, { l: "Sasnaka Sansada Foundation", src: T3 }] },
 ];
