@@ -1,5 +1,5 @@
-import degree from "./Assets/Degree.png";
-import transcript from "./Assets/Transcript.png";
+import degree from "./Assets/Degree.webp";
+import transcript from "./Assets/Transcript.webp";
 import president from "./Assets/presidents.jpeg";
 import participation from "./Assets/participation.jpeg";
 import hanuman from "./Assets/hanuman.jpeg";
