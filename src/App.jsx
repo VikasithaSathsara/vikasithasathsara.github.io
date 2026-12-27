@@ -23,7 +23,7 @@ import {
     MOMENTS,
     ACADEMIC_PROJECTS,
 } from "./data";
-import dp from "./Assets/dp.png";
+import dp from "./Assets/dp.webp";
 import { FaGithub } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
 import { FaLinkedin } from "react-icons/fa";
